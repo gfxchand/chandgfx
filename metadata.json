@@ -1,0 +1,6 @@
+{
+  "name": "OneClick Print",
+  "description": "Instant 300 DPI passport photo, ID card, and document print studio for cyber cafes and photo shops. 100% in-browser with zero uploads.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
